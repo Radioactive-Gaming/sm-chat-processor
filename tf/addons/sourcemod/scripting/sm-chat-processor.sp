@@ -8,7 +8,7 @@
 #define PLUGIN_NAME "[ANY] Chat-Processor"
 #define PLUGIN_AUTHOR "KeithGDR"
 #define PLUGIN_DESCRIPTION "Replacement for Simple Chat Processor to help plugins access an easy API for chat modifications."
-#define PLUGIN_VERSION "2.3.4"
+#define PLUGIN_VERSION "2.3.5"
 #define PLUGIN_CONTACT "https://keithgdr.github.io/"
 
 ////////////////////
