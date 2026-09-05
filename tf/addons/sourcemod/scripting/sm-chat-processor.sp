@@ -14,7 +14,7 @@
 ////////////////////
 //Includes
 #include <sourcemod>
-#include <chat-processor>
+#include <sm-chat-processor>
 #include <colorvariables>
 
 ////////////////////
