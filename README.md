@@ -4,6 +4,10 @@ A fork of [KiethGDR's plugin](https://forums.alliedmods.net/showthread.php?t=286
 
 A Sourcemod plugin which allows other plugins to add and manage chat related features.
 
+## Dependencies
+
+- [Color Variables](https://github.com/Radioactive-Gaming/sm-color-variables)
+
 ## Installation
 
 - Add the compiled plugin `chat-processor.smx` to `tf/addons/sourcemod/plugins/`.
