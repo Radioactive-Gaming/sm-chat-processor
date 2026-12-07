@@ -165,14 +165,14 @@ There is an additional configuration file `tf/addons/sourcemod/configs/chat_proc
 	
 	"tf"
 	{
-		"TF_Chat_Team_Loc"	"(TEAM) {1} : {2}"
-		"TF_Chat_Team"	"(TEAM) {1} : {2}"
-		"TF_Chat_Team_Dead"	"*DEAD*(TEAM) {1} : {2}"
-		"TF_Chat_Spec"	"(Spectator) {1} : {2}"
-		"TF_Chat_All"	"{1} : {2}"
-		"TF_Chat_AllDead"	"*DEAD* {1} : {2}"
-		"TF_Chat_AllSpec"	"*SPEC* {1} : {2}"
-		"TF_Chat_Coach"	"(Coach) {1} : {2}"
+		"TF_Chat_Team_Loc"	"(TEAM) {1}{3} : {2}"
+		"TF_Chat_Team"	"(TEAM) {1}{3} : {2}"
+		"TF_Chat_Team_Dead"	"*DEAD*(TEAM) {1}{3} : {2}"
+		"TF_Chat_Spec"	"(Spectator) {1}{3} : {2}"
+		"TF_Chat_All"	"{1}{3} : {2}"
+		"TF_Chat_AllDead"	"*DEAD* {1}{3} : {2}"
+		"TF_Chat_AllSpec"	"*SPEC* {1}{3} : {2}"
+		"TF_Chat_Coach"	"(Coach) {1}{3} : {2}"
 	}
 	
 	"tf2classic"
